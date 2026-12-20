@@ -10,8 +10,7 @@
 </p>
 <p align="center">
   <img alt="Astro: 7" src="https://img.shields.io/badge/Astro-7-1d2733?style=flat-square&logo=astro&logoColor=white">
-  <img alt="Three.js: 0.187" src="https://img.shields.io/badge/Three.js-0.187-1d2733?style=flat-square&logo=threedotjs&logoColor=white">
-  <img alt="Vitest: test" src="https://img.shields.io/badge/Vitest-test-1d2733?style=flat-square&logo=vitest&logoColor=white">
+  <img alt="Three.js: 3B" src="https://img.shields.io/badge/Three.js-3B-1d2733?style=flat-square&logo=threedotjs&logoColor=white">
   <img alt="dil: Türkçe" src="https://img.shields.io/badge/dil-T%C3%BCrk%C3%A7e-c0392b?style=flat-square">
   <img alt="içerik lisansı: CC BY-SA 4.0" src="https://img.shields.io/badge/i%C3%A7erik%20lisans%C4%B1-CC%20BY--SA%204.0-1d2733?style=flat-square">
 </p>
@@ -28,7 +27,7 @@
 
 Laboratuvar finaline hazırlanırken her deneyin ne ölçtüğünü, düzeneğin nasıl kurulduğunu ve sayıların
 nereden geldiğini tek yerde görmek için yapıldı. Dersler deney videolarındaki adımları ve ölçümleri temel
-alır; her bölüm bir çizim ve hesapla anlatılır, sonunda kendini denediğin sorular vardır.
+alır; her bölüm bir çizim ve hesapla anlatılır, sonunda kendini sınayabileceğin sorular vardır.
 
 ## Neler var?
 
@@ -54,12 +53,12 @@ alır; her bölüm bir çizim ve hesapla anlatılır, sonunda kendini denediğin
     <td width="50%" valign="top">
       <img alt="Optik dersleri: ışıktan dalga optiğine, ünite listesi" src="readme/optik.jpg"><br>
       <b>Optik dersleri (FİZ213)</b><br>
-      Optik dersinin konuları sıra sıra: kırılma, yansıma, prizmalar, mercekler, girişim. Her ünitede çözümlü örnek ve sorular.
+      Optik dersinin konuları sırasıyla: kırılma, yansıma, prizmalar, mercekler, girişim. Her ünitede çözümlü örnek ve sorular.
     </td>
   </tr>
 </table>
 
-Her deneyin dersleri tek bir **PDF** olarak da indirilebilir (dersler, sorular ve cevap anahtarı).
+**Deney 7-A (kutuplanma) ve 7-B (polarimetre)** de aynı biçimde ders, soru ve 3B masayla sitede. Her deneyin dersleri tek bir **PDF** olarak da indirilebilir (dersler, sorular ve cevap anahtarı).
 
 ## Önemli not
 
@@ -68,7 +67,7 @@ Her deneyin dersleri tek bir **PDF** olarak da indirilebilir (dersler, sorular v
 
 ## Bu depo
 
-Bu depoda sitenin **derlenmiş** dosyaları var; GitHub Pages buradan yayımlar. Kaynak kod ayrı bir depoda tutuluyor.
+Bu depoda sitenin **derlenmiş** dosyaları var; site GitHub Pages ile buradan yayımlanır. Kaynak kod ayrı bir depoda tutuluyor.
 
 - `deney/`: laboratuvar dersleri (Deney 5, 6, 7-A, 7-B, 8)
 - `optik/`, `ders/`: optik dersi üniteleri
@@ -76,7 +75,7 @@ Bu depoda sitenin **derlenmiş** dosyaları var; GitHub Pages buradan yayımlar.
 - `indir/`, `pdf/`: PDF'ler
 - `readme/`: bu dosyadaki görseller
 
-Yapım: Astro, three.js; fizik hesapları saf işlevler olarak yazıldı ve Vitest ile test edildi. Sorun ya da öneri için [Issues](../../issues).
+Yapım: Astro, three.js. Fizik hesapları ayrı kaynak depoda, arayüzden bağımsız işlevler olarak yazıldı ve birim testleriyle denetlendi. Sorun ya da öneri için [Issues](../../issues).
 
 ## English
 
@@ -87,14 +86,15 @@ not reviewed by the instructor.
 
 ## Lisans
 
-**İçerik: [CC BY-SA 4.0](LICENSE).** Dersler, metinler, sorular, çizimler, şemalar ve ekran görüntüleri
-Creative Commons Atıf-AynıLisanslaPaylaş 4.0 lisansıyla paylaşılır:
+**İçerik: [CC BY-SA 4.0](LICENSE).** Dersler, sorular, çizimler, PDF belgeleri ve ekran görüntüleri Creative Commons Atıf-AynıLisanslaPaylaş 4.0 lisansıyla paylaşılır.
+HTML sayfalarının içindeki metinler de bu kapsamdadır.
 
 - **Serbestsin:** kopyalayabilir, dağıtabilir, değiştirebilir, üzerine yenisini yapabilirsin; ticari kullanım dahil.
 - **Atıf zorunlu:** kaynağı belirtmeli, değişiklik yaptıysan bunu söylemelisin. Atıf: *Mehmet Yiğit Kasap, Optik Laboratuvarı çalışma sitesi, https://yigitkasap.github.io/optik-laboratuvari/*.
-- **Aynı lisansla paylaşma zorunlu:** türettiğin içeriği de CC BY-SA 4.0 ile herkese açık paylaşmak zorundasın.
+- **Aynı lisansla paylaşma zorunlu:** türettiğin içeriği başkalarıyla paylaşırsan, onu da CC BY-SA 4.0 (ya da uyumlu bir lisans) ile paylaşmak zorundasın; kapalı bir lisansa çeviremezsin.
 
-**Yazılım kodu: © 2026 Mehmet Yiğit Kasap, tüm hakları saklıdır.** Bu depodaki derlenmiş kod (HTML yapısı, JavaScript, CSS)
-CC BY-SA kapsamında değildir; izinsiz kopyalanamaz ve yeniden kullanılamaz.
+**Yazılım kodu: © 2026 Mehmet Yiğit Kasap, tüm hakları saklıdır.** Kök dizindeki `LICENSE` dosyası yalnız içeriği kapsar.
+Sayfa şablonları, CSS, JavaScript ve 3B sahne kodu CC BY-SA 4.0 kapsamında değildir; yazılı izin olmadan kopyalanamaz,
+değiştirilemez ve yeniden kullanılamaz.
 
 Üçüncü taraf kütüphaneler ve yazı tipleri kendi lisanslarındadır: [NOTICE.md](NOTICE.md).
