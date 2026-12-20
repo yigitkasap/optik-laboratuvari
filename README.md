@@ -6,21 +6,20 @@
 </p>
 
 <p align="center">
-  <a href="https://yigitkasap.github.io/optik-lab-onizleme/"><img alt="Canlı site" src="https://img.shields.io/badge/canl%C4%B1%20site-a%C3%A7-1b7d44?style=for-the-badge"></a>
+  <a href="https://yigitkasap.github.io/optik-laboratuvari/"><img alt="Canlı site" src="https://img.shields.io/badge/canl%C4%B1%20site-a%C3%A7-1b7d44?style=for-the-badge"></a>
 </p>
 <p align="center">
   <img alt="Astro: 7" src="https://img.shields.io/badge/Astro-7-1d2733?style=flat-square&logo=astro&logoColor=white">
   <img alt="Three.js: 0.187" src="https://img.shields.io/badge/Three.js-0.187-1d2733?style=flat-square&logo=threedotjs&logoColor=white">
   <img alt="Vitest: test" src="https://img.shields.io/badge/Vitest-test-1d2733?style=flat-square&logo=vitest&logoColor=white">
   <img alt="dil: Türkçe" src="https://img.shields.io/badge/dil-T%C3%BCrk%C3%A7e-c0392b?style=flat-square">
-  <img alt="kod: AGPL-3.0" src="https://img.shields.io/badge/kod-AGPL--3.0-1d2733?style=flat-square">
-  <img alt="içerik: CC BY-SA 4.0" src="https://img.shields.io/badge/i%C3%A7erik-CC%20BY--SA%204.0-1d2733?style=flat-square">
+  <img alt="içerik lisansı: CC BY-SA 4.0" src="https://img.shields.io/badge/i%C3%A7erik%20lisans%C4%B1-CC%20BY--SA%204.0-1d2733?style=flat-square">
 </p>
 
 <p align="center">
-  <a href="https://yigitkasap.github.io/optik-lab-onizleme/"><b>Lab dersleri</b></a> ·
-  <a href="https://yigitkasap.github.io/optik-lab-onizleme/optik/"><b>Optik dersleri</b></a> ·
-  <a href="https://yigitkasap.github.io/optik-lab-onizleme/laboratuvar/"><b>Laboratuvarı gez (3B)</b></a>
+  <a href="https://yigitkasap.github.io/optik-laboratuvari/"><b>Lab dersleri</b></a> ·
+  <a href="https://yigitkasap.github.io/optik-laboratuvari/optik/"><b>Optik dersleri</b></a> ·
+  <a href="https://yigitkasap.github.io/optik-laboratuvari/laboratuvar/"><b>Laboratuvarı gez (3B)</b></a>
 </p>
 
 <p align="center"><img alt="Ana sayfa: Aynadan interferometreye, Deney 5 ders listesi" src="readme/ana.jpg" width="100%"></p>
@@ -88,13 +87,14 @@ not reviewed by the instructor.
 
 ## Lisans
 
-Bu proje herkesin yararına açık paylaşılır; **alıp kullanabilir ve geliştirebilirsin, ama yaptığını da aynı şartlarla
-herkese açık paylaşmak zorundasın.**
+**İçerik: [CC BY-SA 4.0](LICENSE).** Dersler, metinler, sorular, çizimler, şemalar ve ekran görüntüleri
+Creative Commons Atıf-AynıLisanslaPaylaş 4.0 lisansıyla paylaşılır:
 
-| Ne | Lisans | Ne demek |
-|---|---|---|
-| Yazılım kodu | [GNU AGPL-3.0](LICENSE) | Kodu değiştirip dağıtır **ya da bir web sitesinde çalıştırırsan**, değiştirdiğin kaynak kodu da AGPL-3.0 ile kullanıcılara açmak zorundasın. |
-| Dersler, metinler, sorular, çizimler, görseller | [CC BY-SA 4.0](LICENSE-icerik.md) | Atıf yaparak kullanabilir, değiştirebilirsin; türettiğin içeriği de CC BY-SA 4.0 ile paylaşmak zorundasın. |
-| Üçüncü taraf kütüphaneler ve yazı tipleri | Kendi lisansları | [NOTICE.md](NOTICE.md) |
+- **Serbestsin:** kopyalayabilir, dağıtabilir, değiştirebilir, üzerine yenisini yapabilirsin; ticari kullanım dahil.
+- **Atıf zorunlu:** kaynağı belirtmeli, değişiklik yaptıysan bunu söylemelisin. Atıf: *Mehmet Yiğit Kasap, Optik Laboratuvarı çalışma sitesi, https://yigitkasap.github.io/optik-laboratuvari/*.
+- **Aynı lisansla paylaşma zorunlu:** türettiğin içeriği de CC BY-SA 4.0 ile herkese açık paylaşmak zorundasın.
 
-Telif hakkı © 2026 Mehmet Yiğit Kasap. Atıf: *Mehmet Yiğit Kasap, Optik Laboratuvarı çalışma sitesi, https://yigitkasap.github.io/optik-lab-onizleme/*.
+**Yazılım kodu: © 2026 Mehmet Yiğit Kasap, tüm hakları saklıdır.** Bu depodaki derlenmiş kod (HTML yapısı, JavaScript, CSS)
+CC BY-SA kapsamında değildir; izinsiz kopyalanamaz ve yeniden kullanılamaz.
+
+Üçüncü taraf kütüphaneler ve yazı tipleri kendi lisanslarındadır: [NOTICE.md](NOTICE.md).
