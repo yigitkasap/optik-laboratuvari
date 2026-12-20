@@ -260,19 +260,16 @@ Cevap: sin(θ + π/2) = cos θ olduğundan dalga sinüs yerine kosinüsle yazıl
 </ol>
 <span class="formul">(1/f) d²f/dx² = (1/v²)(1/g) d²g/dt²</span>
 <ol start="3">
-<li>Sol yan yalnız x’e, sağ yan yalnız t’ye bağlı. Her x ve t için eşit olmaları için ikisi de <strong>aynı sabite</strong> eşit olmalı. Bu sabit −α² seçilir.</li>
-<li>x denklemi: d²f/dx² = −α² f, yani f’’ + α² f = 0.</li>
-<li>Operatör yöntemi: d/dx = u yazılır, (u² + α²) f = 0; f ≠ 0 olduğundan u² = −α², u = ±iα.</li>
-<li>df/dx = ±iα f → ln f = ±iαx → f = e^(±iαx). Genel çözüm iki çözümün toplamıdır:</li>
+<li>Sol yan yalnız x’e, sağ yan yalnız t’ye bağlıdır. t sabitken x değiştirilebilir. Eşitlik her x için sağlanacaksa sol yan sabit olmalıdır. Aynı nedenle sağ yan da sabittir. İki yan aynı sabite eşittir.</li>
+<li>Sinüzoidal dalgaları elde etmek için sabit −α² seçilir. Burada α pozitif bir sabittir. Sinüs ve kosinüsün ikinci türevi kendisinin negatif bir katıdır. Bu seçim salınımlı çözümler verir. Uzay denklemi f’’ = −α² f, zaman denklemi g’’ = −α² v² g olur.</li>
 </ol>
+<p><strong>Birinci yol: sinüs ve kosinüs.</strong> f(x) = cos αx için f’ = −α sin αx ve f’’ = −α² cos αx olur. f(x) = sin αx için f’ = α cos αx ve f’’ = −α² sin αx olur. İki fonksiyon da uzay denklemini sağlar. Denklem doğrusal olduğu için genel çözüm f(x) = A cos αx + B sin αx’tir. A ve B sınır koşullarına göre belirlenen sabitlerdir. Örneğin f(0) = 0 ise kosinüs katsayısı sıfır olur. Zaman denklemi de benzer biçimde g(t) = C cos(αvt) + D sin(αvt) çözümünü verir.</p>
+<p><strong>İkinci yol: karmaşık üstel fonksiyon.</strong> Sanal birim i, i² = −1 özelliğini taşır. Euler bağıntısı e^(iθ) = cos θ + i sin θ biçimindedir. Burada θ radyan cinsinden açıdır.</p>
+<p>Uzay denkleminde f(x) = e^(ux) deneyelim. u sabit bir katsayıdır. İki kez türev alınca f’’ = u² e^(ux) olur. Denklem u² = −α² koşulunu verir. Buradan u = ±iα bulunur. İki çözümü toplarsak:</p>
 <span class="formul">f(x) = A e^(iαx) + B e^(−iαx) = A' cos αx + B' sin αx</span>
-<ol start="7">
-<li>Son satır f(x) = B’ sin αx olur. Bu, cos teriminin atılmasıdır; bunun için f(0) = 0 koşulu gerekir (x = 0’da yer değiştirme sıfır).</li>
-<li>t denklemi de aynı yolla: g’’ = −α² v² g → g(t) = e^(±iαvt).</li>
-</ol>
-<p>Karşılaştırınca: <strong>α = k</strong> (dalga sayısı) ve <strong>αv = ω</strong>. Çarpım f(x)g(t) içinde e^(i(kx − ωt)) gibi terimler bulunur; bunun sanal kısmı sin(kx − ωt), yani Ders 3’teki ilerleyen sinüs dalgasıdır.</p>
-<p>Not: Gerçek fonksiyonlarla yazılan tek bir çarpım, örneğin sin kx · cos ωt, <strong>duran dalga</strong>dır (düğüm noktaları yerinde kalır). İlerleyen dalga, iki duran dalganın toplamından ya da karmaşık üstel çarpımdan elde edilir: sin(kx − ωt) = sin kx cos ωt − cos kx sin ωt.</p>
-<p>Euler formülü: e^(±iαx) = cos αx ± i sin αx.</p>
+<p>A ve B burada karmaşık üstel terimlerin katsayılarıdır. A’ ve B’ Euler bağıntısıyla elde edilen kosinüs ve sinüs katsayılarıdır. f(0) = 0 ise A’ = 0 olur. Zaman denkleminin iki bağımsız çözümü e^(iαvt) ve e^(−iαvt)’dir.</p>
+<p>Uzaydaki dalga sayısı α = k, zamandaki açısal frekans αv = ω olur. Çarpım f(x)g(t) içinde e^(i(kx − ωt)) gibi terimler bulunur. Euler bağıntısıyla bunun sanal kısmı sin(kx − ωt) elde edilir. Bu, Ders 3’teki ilerleyen sinüs dalgasıdır.</p>
+<p>Tek bir gerçek çarpım, örneğin sin kx · cos ωt, <strong>duran dalga</strong> oluşturur. Düğüm noktaları (yer değiştirmesi sürekli sıfır olan noktalar) yerinde kalır. İlerleyen dalga iki duran dalganın toplamından da elde edilebilir: sin(kx − ωt) = sin kx cos ωt − cos kx sin ωt.</p>
 <h2 id="4-sinüzoidal-dalga-denklemi-sağlıyor-mu"><span class="bno">4.</span>Sinüzoidal dalga denklemi sağlıyor mu?</h2>
 <p>y = a sin(kx − ωt) alalım:</p>
 <ul>
@@ -976,15 +973,14 @@ Cevap: Sıvıda dalga boyu λ/n olur; karanlık koşulu 2nt = mλ ve r² = mλR/
 <p>kadar kayar: (589,0 · 589,6)/(2 · 0,6) nm = <strong>0,289 mm</strong>.</p>
 <p>Deney 8’deki gerçek ölçüm ve sayım kuralları: <code>deney8/03-sacak-sayma-ve-dalga-boyu</code>.</p>
 <h2 id="4-fabry-perot-çok-demetli-girişim"><span class="bno">4.</span>Fabry-Perot: çok demetli girişim</h2>
-<p><strong>Düzenek:</strong> Yüksek yansıtıcılıklı (R), birbirine paralel iki yarı geçirgen ayna; aralarında d kalınlıklı hava boşluğu. Işık aynalar arasında defalarca gidip gelir ve her gidiş-dönüşte bir kısmı dışarı çıkar. Komşu iki çıkan ışın arasındaki yol farkı Michelson’daki gibi 2d cos θ’dır.</p>
-<p><strong>Ana fikir:</strong> İki demette şiddet cos² gibi yumuşak değişir; çok sayıda demet toplanınca tepe koşulundan biraz sapmak bile ışınların fazörlerini dağıtır ve toplam hızla sıfıra iner. Bu yüzden saçaklar <strong>ince, keskin ve aralar karanlıktır</strong>. Geometrik serinin toplamı <strong>Airy fonksiyonunu</strong> verir (türetim: <code>deney8/04-fabry-perot-airy</code>):</p>
+<p><strong>Düzenek ve yansıtma oranı R.</strong> İki paralel, yarı geçirgen ayna arasında d kalınlıklı hava boşluğu bulunur. R, yansıyan ışık şiddetinin gelen ışık şiddetine oranıdır. R = 0,80 ise gelen şiddetin %80’i yansır. Işık aynalar arasında defalarca gidip gelir ve her gidiş-dönüşte bir kısmı dışarı çıkar. Komşu iki çıkan demetin yol farkı 2d cos θ’dır.</p>
+<p><strong>Airy fonksiyonu.</strong> Aynalardan çıkan çok sayıda demetin üst üste binmesine çok demetli girişim denir. Geçen şiddet I, en büyük geçen şiddet Imax ile gösterilir. Komşu demetlerin faz farkı δ = 4πd cos θ/λ’dır. Airy fonksiyonu, faz farkına bağlı olarak I/Imax oranını verir. Paydadaki F aynaların yansıtma oranına bağlı bir katsayıdır.</p>
 <span class="formul">I / Imax = 1 / (1 + F sin²(δ/2)),  F = 4R / (1 − R)²,  δ = 4π d cos θ / λ</span>
-<ul>
-<li>Tepe koşulu yine 2d cos θ = mλ: halkalar Michelson’la aynı yerdedir (çizim). Saçak sayarak λ = 2dm/m aynen geçerlidir.</li>
-<li>R büyüdükçe F büyür, tepeler daralır. R = 0,80 için F = <strong>80</strong>.</li>
-<li><strong>Keskinlik (finesse)</strong> N ≈ π√R/(1 − R): R = 0,80’de <strong>14,0</strong>, R = 0,90’da <strong>29,8</strong>. N, iki komşu tepe arasının tepe genişliğine oranıdır (Michelson için yaklaşık 2).</li>
-<li><strong>Ayırma gücü</strong> λ/Δλ ≈ m N. Örnek: d = 5,0 mm, λ = 589,3 nm → m = 2d/λ = 16 969; R = 0,80 ile λ/Δλ ≈ 2,4 × 10^5, ayırt edilebilen en küçük fark Δλ ≈ <strong>0,0025 nm</strong>. Sodyum çiftinin 0,6 nm’lik farkı rahatça ayrılır; ancak bu d için ardışık mertebeler arası aralık (serbest tayf aralığı λ²/(2d)) yalnız <strong>0,035 nm</strong>’dir, mertebeler karışabilir.</li>
-</ul>
+<p>Demetler aynı fazdaysa δ = 2mπ olur (m tam sayı, girişim mertebesi); o zaman sin²(δ/2) = 0 ve I/Imax = 1’dir. δ = 4πd cos θ/λ olduğundan tepe koşulu 2d cos θ = mλ’dır. Halkalar Michelson ile aynı yerdedir. Saçak sayarak λ = 2Δd/m bağıntısı kullanılabilir (Δd aynanın yer değiştirmesi, m sayılan saçak sayısı).</p>
+<p><strong>Airy katsayısı F.</strong> F = 4R/(1 − R)² bağıntısıyla hesaplanır. R = 0,80 için F = 4 × 0,80/(1 − 0,80)² = 80’dir. R büyüdükçe F büyür. Tepe koşulundan küçük bir sapma bile şiddeti hızla düşürür ve saçaklar daralır. En küçük şiddet sin²(δ/2) = 1 iken görülür. Imin/Imax = 1/(1 + F) olduğundan R = 0,80 için oran 1/81 ≈ %1,2’dir. Minimum şiddet sıfır değildir.</p>
+<p><strong>Keskinlik (finesse) N.</strong> Komşu iki tepenin aralığının, bir tepenin yarı maksimum şiddetteki tam genişliğine oranıdır. N ≈ π√R/(1 − R). Örneğin R = 0,80 için N ≈ π√0,80/0,20 ≈ 14,0’dır. Tepe aralığı, tepe genişliğinin yaklaşık 14 katıdır. R = 0,90 için N ≈ 29,8 olur. Michelson için oran yaklaşık 2’dir.</p>
+<p><strong>Ayırma gücü.</strong> Birbirine çok yakın iki tayf çizgisini, yani iki dalga boyunu ayırt edebilme ölçüsüdür. Δλ ayırt edilebilen en küçük dalga boyu farkıdır. Ayırma gücü λ/Δλ ≈ mN bağıntısıyla hesaplanır. Örneğin θ = 0, d = 5,0 mm ve λ = 589,3 nm için m = 2d/λ ≈ 16 969’dur. R = 0,80 ile λ/Δλ ≈ 2,4 × 10^5 ve Δλ ≈ 0,0025 nm bulunur.</p>
+<p><strong>Serbest tayf aralığı.</strong> Birbirini izleyen girişim mertebelerinin dalga boyu cinsinden aralığıdır. Yakın dalga boyları için eksen doğrultusunda λ²/(2d) ile hesaplanır. Aynı örnekte λ²/(2d) ≈ 0,035 nm’dir. Sodyum çiftinin 0,6 nm’lik farkı ayırma sınırından büyüktür. Ancak serbest tayf aralığını da aştığı için farklı mertebelerin tepeleri karışabilir.</p>
 <p><strong>Michelson ile Fabry-Perot karşılaştırması:</strong></p>
 <ul>
 <li>İkisi de genlik bölünmesi; ikisinde de 2d cos θ = mλ, dairesel eşit eğim halkaları.</li>

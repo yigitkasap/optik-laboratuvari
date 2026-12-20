@@ -17,19 +17,16 @@
 </ol>
 <span class="formul">(1/f) d²f/dx² = (1/v²)(1/g) d²g/dt²</span>
 <ol start="3">
-<li>Sol yan yalnız x’e, sağ yan yalnız t’ye bağlı. Her x ve t için eşit olmaları için ikisi de <strong>aynı sabite</strong> eşit olmalı. Bu sabit −α² seçilir.</li>
-<li>x denklemi: d²f/dx² = −α² f, yani f’’ + α² f = 0.</li>
-<li>Operatör yöntemi: d/dx = u yazılır, (u² + α²) f = 0; f ≠ 0 olduğundan u² = −α², u = ±iα.</li>
-<li>df/dx = ±iα f → ln f = ±iαx → f = e^(±iαx). Genel çözüm iki çözümün toplamıdır:</li>
+<li>Sol yan yalnız x’e, sağ yan yalnız t’ye bağlıdır. t sabitken x değiştirilebilir. Eşitlik her x için sağlanacaksa sol yan sabit olmalıdır. Aynı nedenle sağ yan da sabittir. İki yan aynı sabite eşittir.</li>
+<li>Sinüzoidal dalgaları elde etmek için sabit −α² seçilir. Burada α pozitif bir sabittir. Sinüs ve kosinüsün ikinci türevi kendisinin negatif bir katıdır. Bu seçim salınımlı çözümler verir. Uzay denklemi f’’ = −α² f, zaman denklemi g’’ = −α² v² g olur.</li>
 </ol>
+<p><strong>Birinci yol: sinüs ve kosinüs.</strong> f(x) = cos αx için f’ = −α sin αx ve f’’ = −α² cos αx olur. f(x) = sin αx için f’ = α cos αx ve f’’ = −α² sin αx olur. İki fonksiyon da uzay denklemini sağlar. Denklem doğrusal olduğu için genel çözüm f(x) = A cos αx + B sin αx’tir. A ve B sınır koşullarına göre belirlenen sabitlerdir. Örneğin f(0) = 0 ise kosinüs katsayısı sıfır olur. Zaman denklemi de benzer biçimde g(t) = C cos(αvt) + D sin(αvt) çözümünü verir.</p>
+<p><strong>İkinci yol: karmaşık üstel fonksiyon.</strong> Sanal birim i, i² = −1 özelliğini taşır. Euler bağıntısı e^(iθ) = cos θ + i sin θ biçimindedir. Burada θ radyan cinsinden açıdır.</p>
+<p>Uzay denkleminde f(x) = e^(ux) deneyelim. u sabit bir katsayıdır. İki kez türev alınca f’’ = u² e^(ux) olur. Denklem u² = −α² koşulunu verir. Buradan u = ±iα bulunur. İki çözümü toplarsak:</p>
 <span class="formul">f(x) = A e^(iαx) + B e^(−iαx) = A' cos αx + B' sin αx</span>
-<ol start="7">
-<li>Son satır f(x) = B’ sin αx olur. Bu, cos teriminin atılmasıdır; bunun için f(0) = 0 koşulu gerekir (x = 0’da yer değiştirme sıfır).</li>
-<li>t denklemi de aynı yolla: g’’ = −α² v² g → g(t) = e^(±iαvt).</li>
-</ol>
-<p>Karşılaştırınca: <strong>α = k</strong> (dalga sayısı) ve <strong>αv = ω</strong>. Çarpım f(x)g(t) içinde e^(i(kx − ωt)) gibi terimler bulunur; bunun sanal kısmı sin(kx − ωt), yani Ders 3’teki ilerleyen sinüs dalgasıdır.</p>
-<p>Not: Gerçek fonksiyonlarla yazılan tek bir çarpım, örneğin sin kx · cos ωt, <strong>duran dalga</strong>dır (düğüm noktaları yerinde kalır). İlerleyen dalga, iki duran dalganın toplamından ya da karmaşık üstel çarpımdan elde edilir: sin(kx − ωt) = sin kx cos ωt − cos kx sin ωt.</p>
-<p>Euler formülü: e^(±iαx) = cos αx ± i sin αx.</p></article><article class="sayfa metin"><div class="ust"><span>Optik 5 · Dalga denklemi ve çözümleri</span><span>s. 4</span></div><h2 id="4-sinüzoidal-dalga-denklemi-sağlıyor-mu"><span class="bno">4.</span>Sinüzoidal dalga denklemi sağlıyor mu?</h2>
+<p>A ve B burada karmaşık üstel terimlerin katsayılarıdır. A’ ve B’ Euler bağıntısıyla elde edilen kosinüs ve sinüs katsayılarıdır. f(0) = 0 ise A’ = 0 olur. Zaman denkleminin iki bağımsız çözümü e^(iαvt) ve e^(−iαvt)’dir.</p>
+<p>Uzaydaki dalga sayısı α = k, zamandaki açısal frekans αv = ω olur. Çarpım f(x)g(t) içinde e^(i(kx − ωt)) gibi terimler bulunur. Euler bağıntısıyla bunun sanal kısmı sin(kx − ωt) elde edilir. Bu, Ders 3’teki ilerleyen sinüs dalgasıdır.</p>
+<p>Tek bir gerçek çarpım, örneğin sin kx · cos ωt, <strong>duran dalga</strong> oluşturur. Düğüm noktaları (yer değiştirmesi sürekli sıfır olan noktalar) yerinde kalır. İlerleyen dalga iki duran dalganın toplamından da elde edilebilir: sin(kx − ωt) = sin kx cos ωt − cos kx sin ωt.</p></article><article class="sayfa metin"><div class="ust"><span>Optik 5 · Dalga denklemi ve çözümleri</span><span>s. 4</span></div><h2 id="4-sinüzoidal-dalga-denklemi-sağlıyor-mu"><span class="bno">4.</span>Sinüzoidal dalga denklemi sağlıyor mu?</h2>
 <p>y = a sin(kx − ωt) alalım:</p>
 <ul>
 <li>∂y/∂x = a k cos(kx − ωt), ∂²y/∂x² = −k² a sin(kx − ωt) = <strong>−k² y</strong>.</li>
