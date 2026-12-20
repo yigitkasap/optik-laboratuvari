@@ -208,7 +208,7 @@ sin φ’ = 1,000 · sin 30° / 1,520 = 0,500/1,520 = 0,329 → φ’ = 19,2°. 
 <h2 id="6-sınavda-sorulabilecekler"><span class="bno">6.</span>Sınavda sorulabilecekler</h2>
 <ul>
 <li><strong>Snell yasasını yazın ve her sembolü tanımlayın.</strong><br>
-Cevap: n sin φ = n’ sin φ’. n ışığın geldiği ortamın kırılma indisi, φ o ortamdaki gelme açısı; n’ ışığın girdiği ortamın indisi, φ’ kırılma açısıdır. Açılar yüzeyden değil normalden ölçülür. Her indis kendi ortamındaki açıyla çarpılır: n sin φ çarpımı sınırın iki yanında aynıdır.</li>
+Cevap: n sin φ = n’ sin φ’. n ışığın geldiği ortamın kırılma indisi, φ o ortamdaki gelme açısı; n’ ışığın girdiği ortamın indisi, φ’ kırılma açısıdır. Açılar yüzeyden değil normalden ölçülür. Her indis kendi ortamındaki açının sinüsüyle çarpılır: n sin φ çarpımı sınırın iki yanında aynıdır.</li>
 <li><strong>Havadan cama (1,520) 30° ile gelen ışının kırılma açısı?</strong><br>
 Cevap: sin φ’ = 1,000 · sin 30°/1,520 = 0,500/1,520 = 0,329 → φ’ = 19,2°. Işın çok yoğun ortama girdiği için normale yaklaşır (φ’ &lt; φ), sonuç tutarlıdır; sapma 30° − 19,2° = 10,8°. 49,5° çıkarsa Snell çapraz yazılmıştır (n sin φ’ = n’ sin φ): ışın normalden uzaklaşmış olur ki bu fiziksel olarak yanlıştır.</li>
 <li><strong>Camdan havaya, camda 30° ile gelen ışın?</strong><br>
@@ -499,6 +499,7 @@ Cevap: Sınırda ışın ikinci yüzden sıyırarak çıkar (φ2 = 90°), yani i
 <li>s’ = s (n’/n)(cos φ’/cos φ). Paraksiyel ışınlarda cos φ ≈ cos φ’ ≈ 1:</li>
 </ol>
 <span class="formul">s'/s = n'/n   (n: cismin ortamı, n': gözlemcinin ortamı)</span>
+<p>Bu türetimde s, s’ ve h <strong>uzaklık büyüklükleridir</strong> (hepsi pozitif). İşaret kuralıyla yazınca görüntü cisimle aynı tarafta ve sanal olduğu için s’ = −(n’/n) s olur (aşağıdaki Gauss denetimi). Sınavda işaretli yazman istenirse eksi işaretini unutma.</p>
 <p><strong>Önemli tuzak:</strong> Snell “n’ sin φ = n sin φ’” diye çaprazlanarak yazılırsa sonuç <strong>s’/s = n/n’</strong> çıkar. Bu, Ders 3’teki biçim tuzağının ta kendisidir. Bu yanlış sonucu suya uygularsak 4,0 cm derindeki cisim 4,0 · 1,333 = 5,33 cm derinde, yani <strong>daha derinde</strong> görünürdü. Oysa havuzun dibi herkesin bildiği gibi <strong>daha sığ</strong> görünür. Doğru biçimle s’ = 4,0 · 1,000/1,333 = 3,00 cm.</p>
 <p><strong>Gauss bağıntısıyla denetim:</strong> Küresel kırıcı yüzeyin Gauss bağıntısı n/s + n’/s’ = (n’ − n)/r’dir. Düzlem yüzeyde r = ∞, sağ taraf sıfır: n/s + n’/s’ = 0 → s’ = −(n’/n) s. Eksi işaret görüntünün sanal olduğunu, cisimle aynı tarafta olduğunu söyler; büyüklük s n’/n’dir, yukarıdaki sonuçla aynı. Bu türetim Optik 3’te ayrıntılı işleniyor.</p>
 <p><strong>Örnekler:</strong></p>
@@ -524,7 +525,7 @@ Cevap: Sınırda ışın ikinci yüzden sıyırarak çıkar (φ2 = 90°), yani i
 <li>Minimum sapma: φ1 = φ2, φ1’ = φ2’ = α/2; n’/n = sin ½(α + δm)/sin ½α; δm = 2 asin[(n’/n) sin(α/2)] − α.</li>
 <li>İnce prizma: δ = (n − 1)α. Prizma diyoptrisi: 100 tan δ.</li>
 <li>Dispersiyon: V = (nF − nC)/(nD − 1), ν = 1/V; açısal dispersiyon φ’C − φ’F.</li>
-<li>Düzlem ayna: s = s’. Görünür derinlik (paraksiyel): s’/s = n’/n.</li>
+<li>Düzlem ayna: |s’| = s (işaretle s’ = −s). Görünür derinlik (paraksiyel): s’/s = n’/n.</li>
 </ul>
 <p><strong>Tuzak listesi:</strong></p>
 <ol>
@@ -550,15 +551,15 @@ Cevap: Pay (nF − nC), mavi ile kırmızı arasındaki indis farkıdır ve renk
 <li><strong>φ = 45° ile havadan bu cama giren C ve F ışınlarının açısal dispersiyonu?</strong><br>
 Cevap: Her renk için Snell ayrı uygulanır: φ’C = asin(sin 45°/1,52042) = 27,715° ve φ’F = asin(sin 45°/1,52933) = 27,540°. Açısal dispersiyon φ’C − φ’F = 0,1752° = 10,51’. Kırmızının indisi küçük olduğu için daha az kırılır; bu yüzden φ’C &gt; φ’F ve fark pozitiftir.</li>
 <li><strong>Düzlem aynada görüntü nerede, niteliği?</strong><br>
-Cevap: Görüntü aynanın arkasındadır: cisimden aynaya inilen dik doğru üzerinde, aynaya cisimle aynı uzaklıkta (s’ = s). Yansıyan ışınlar ıraksaktır ve yalnız geri uzantıları bu noktada kesişir; ışık oradan gerçekten çıkmadığı için görüntü sanaldır. Bu sonuç her açıdaki ışın için yaklaşımsız geçerlidir; görüntü düz ve cisimle aynı boydadır.</li>
+Cevap: Görüntü aynanın arkasındadır: cisimden aynaya inilen dik doğru üzerinde, aynaya cisimle aynı uzaklıkta (|s’| = s; işaret kuralıyla s’ = −s, m = −s’/s = +1). Yansıyan ışınlar ıraksaktır ve yalnız geri uzantıları bu noktada kesişir; ışık oradan gerçekten çıkmadığı için görüntü sanaldır. Bu sonuç her açıdaki ışın için yaklaşımsız geçerlidir; görüntü düz ve cisimle aynı boydadır.</li>
 <li><strong>Kırılmada neden yalnız paraksiyel ışınlar keskin görüntü verir?</strong><br>
-Cevap: Çok yoğun ortamdaki cisimden çıkan ışınların geri uzantıları tek noktada kesişmez: her ışın için s’ = s (n’/n)(cos φ’/cos φ) olduğundan görüntü noktası açıya bağlıdır. Sudaki 4,0 cm derinlikteki cisim için 5°’lik ışın 2,99 cm, 45°‘lik ışın 1,42 cm verir. Küçük açılarda kosinüsler 1’e yaklaşır ve bütün uzantılar s n’/n = 3,00 cm’de buluşur.</li>
+Cevap: Çok yoğun ortamdaki cisimden çıkan ışınların geri uzantıları tek noktada kesişmez: her ışın için s’ = s (n’/n)(cos φ’/cos φ) olduğundan görüntü noktası açıya bağlıdır. Sudaki 4,0 cm derinlikteki cisim için 5°’lik ışın 2,99 cm, 45°‘lik ışın 1,42 cm verir (uzaklık büyüklükleri; işaretle s’ = −s (n’/n)(cos φ’/cos φ), değerler eksi çıkar). Küçük açılarda kosinüsler 1’e yaklaşır ve bütün uzantılar s n’/n = 3,00 cm’de buluşur.</li>
 <li><strong>Görünür derinlik formülünü türetin.</strong><br>
-Cevap: Işın yüzeyi cismin izdüşümünden h uzakta kessin. Cisim tarafında tan φ = h/s, geri uzantı tarafında tan φ’ = h/s’, yani h = s tan φ = s’ tan φ’. Buradan s’ = s (sin φ/sin φ’)(cos φ’/cos φ). Snell doğru biçimde n sin φ = n’ sin φ’ olduğundan sin φ/sin φ’ = n’/n. Paraksiyel ışınlarda kosinüsler 1 alınınca s’/s = n’/n.</li>
+Cevap: Işın yüzeyi cismin izdüşümünden h uzakta kessin. Cisim tarafında tan φ = h/s, geri uzantı tarafında tan φ’ = h/s’, yani h = s tan φ = s’ tan φ’. Buradan s’ = s (sin φ/sin φ’)(cos φ’/cos φ). Snell doğru biçimde n sin φ = n’ sin φ’ olduğundan sin φ/sin φ’ = n’/n. Paraksiyel ışınlarda kosinüsler 1 alınınca s’/s = n’/n. Burada s, s’ ve h büyüklüktür; işaret kuralıyla görüntü sanal olduğundan s’ = −(n’/n) s yazılır.</li>
 <li><strong>4,0 cm derinlikteki cisim havadan bakınca nerede görünür?</strong><br>
-Cevap: Cisim suda (n = 1,333), gözlemci havada (n’ = 1,000): s’ = s n’/n = 4,0 · 1,000/1,333 = 3,00 cm. Cisim daha sığda görünür; havuz dibinin sığ görünmesi bu yüzdendir. 5,33 cm bulunursa n ile n’ yer değiştirmiştir; cisim daha derinde görünürdü ki bu gözlemle çelişir.</li>
+Cevap: Cisim suda (n = 1,333), gözlemci havada (n’ = 1,000): |s’| = s n’/n = 4,0 · 1,000/1,333 = 3,00 cm; işaret kuralıyla s’ = −3,00 cm (sanal görüntü, cisimle aynı tarafta). Cisim daha sığda görünür; havuz dibinin sığ görünmesi bu yüzdendir. 5,33 cm bulunursa n ile n’ yer değiştirmiştir; cisim daha derinde görünürdü ki bu gözlemle çelişir.</li>
 <li><strong>Su altındaki gözlemci, yüzeyin 30 cm üstündeki cismi nerede görür?</strong><br>
-Cevap: Bu kez cisim havada (n = 1,000), gözlemci suda (n’ = 1,333): s’ = s n’/n = 30 · 1,333 = 40 cm. Cisim gerçekte olduğundan daha uzakta görünür. Genel kural: s’ = s · (gözlemcinin indisi)/(cismin indisi); yoğun ortamdaki cisim yakın, az yoğun ortamdaki cisim uzak görünür.</li>
+Cevap: Bu kez cisim havada (n = 1,000), gözlemci suda (n’ = 1,333): |s’| = s n’/n = 30 · 1,333 = 40 cm; işaret kuralıyla s’ = −40 cm (sanal). Cisim gerçekte olduğundan daha uzakta görünür. Genel kural (büyüklükler): |s’| = s · (gözlemcinin indisi)/(cismin indisi); yoğun ortamdaki cisim yakın, az yoğun ortamdaki cisim uzak görünür.</li>
 <li><strong>Düzlem yüzey için Gauss bağıntısı ne verir?</strong><br>
 Cevap: Küresel kırıcı yüzeyin Gauss bağıntısı n/s + n’/s’ = (n’ − n)/r’dir. Düzlem yüzeyde r = ∞ olduğundan sağ taraf sıfırdır: n/s + n’/s’ = 0 → s’ = −(n’/n) s. Eksi işaret görüntünün sanal olduğunu, cisimle aynı tarafta bulunduğunu söyler; büyüklüğü s n’/n, yani görünür derinlik formülüyle aynıdır.</li>
 </ul>
